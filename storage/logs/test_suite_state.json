@@ -1,0 +1,168 @@
+{
+    "criteria": [
+        {
+            "no": 1,
+            "title": "Registrasi peserta berhasil",
+            "status": "Berhasil",
+            "note": "Peserta tersimpan ID #68"
+        },
+        {
+            "no": 2,
+            "title": "Kode peserta berhasil dibuat",
+            "status": "Berhasil",
+            "note": "Kode: PS-2026-1BB3C6B4"
+        },
+        {
+            "no": 3,
+            "title": "Login peserta menggunakan kode berhasil",
+            "status": "Berhasil",
+            "note": "Verifikasi kode peserta + password_verify() valid."
+        },
+        {
+            "no": 4,
+            "title": "UID RFID dapat didaftarkan",
+            "status": "Berhasil",
+            "note": "Pendaftaran UID di database berhasil (uji baca UID dari reader fisik tersedia di bagian Pengujian Manual)."
+        },
+        {
+            "no": 5,
+            "title": "Login atau pengenalan peserta menggunakan RFID berhasil",
+            "status": "Perlu Pengujian Manual",
+            "note": "Logika backend & query login RFID valid; pengenalan perangkat RFID fisik belum diuji (tidak boleh disamakan dengan simulasi)."
+        },
+        {
+            "no": 6,
+            "title": "UID tidak terdaftar ditolak",
+            "status": "Berhasil",
+            "note": "UID yang tidak ada di DB ditolak."
+        },
+        {
+            "no": 7,
+            "title": "Login Admin berhasil",
+            "status": "Berhasil",
+            "note": "Akun admin \"admin\" terverifikasi."
+        },
+        {
+            "no": 8,
+            "title": "Dashboard menampilkan statistik",
+            "status": "Berhasil",
+            "note": "Statistik langsung dari DB & view v_attendance_progress aktif."
+        },
+        {
+            "no": 9,
+            "title": "Data event dapat dikelola",
+            "status": "Berhasil",
+            "note": "Create & Update lomba di DB berhasil."
+        },
+        {
+            "no": 10,
+            "title": "Data peserta dapat dikelola",
+            "status": "Berhasil",
+            "note": "Update kelas peserta berhasil."
+        },
+        {
+            "no": 11,
+            "title": "Verifikasi menggunakan kode berhasil",
+            "status": "Berhasil",
+            "note": "Kehadiran sesi 1 tercatat metode kode."
+        },
+        {
+            "no": 12,
+            "title": "Verifikasi menggunakan RFID berhasil",
+            "status": "Perlu Pengujian Manual",
+            "note": "Logika verifikasi & penyimpanan metode RFID backend valid; pemindaian perangkat RFID fisik belum diuji."
+        },
+        {
+            "no": 13,
+            "title": "Peserta yang sudah hadir tidak dapat dicatat ulang",
+            "status": "Berhasil",
+            "note": "Constraint uq_attendance_participant_session menolak absensi ganda."
+        },
+        {
+            "no": 14,
+            "title": "Status kehadiran berubah menjadi Hadir",
+            "status": "Berhasil",
+            "note": "Status attendance_logs = valid (ditampilkan sebagai Hadir (Valid) di UI)."
+        },
+        {
+            "no": 15,
+            "title": "Nomor sertifikat unik",
+            "status": "Berhasil",
+            "note": "Unique constraint uq_certificates_nomor menolak nomor duplikat."
+        },
+        {
+            "no": 16,
+            "title": "Peserta belum hadir tidak dapat mengunduh sertifikat",
+            "status": "Berhasil",
+            "note": "Pada 4\/5 kehadiran, trigger DB & guard download menolak sertifikat."
+        },
+        {
+            "no": 17,
+            "title": "Sertifikat PDF berhasil dibuat",
+            "status": "Berhasil",
+            "note": "Dompdf A4 landscape (1 halaman, 22644 bytes)."
+        },
+        {
+            "no": 18,
+            "title": "Nama peserta dan nomor sertifikat benar",
+            "status": "Berhasil",
+            "note": "Teks PDF memuat nama peserta, nomor sertifikat, dan Kepala Sekolah Agus Salim, S.Kom."
+        }
+    ],
+    "security": [
+        {
+            "title": "UID tidak terdaftar ditolak",
+            "status": "Berhasil",
+            "note": "Query RFID mengembalikan kosong untuk UID tidak terdaftar."
+        },
+        {
+            "title": "Kehadiran ganda ditolak",
+            "status": "Berhasil",
+            "note": "SQLSTATE 23000 menolak duplikasi pada sesi yang sama."
+        },
+        {
+            "title": "Nomor sertifikat tidak boleh duplikat",
+            "status": "Berhasil",
+            "note": "SQLSTATE 23000 menolak duplikasi nomor sertifikat."
+        },
+        {
+            "title": "Peserta tidak dapat membuka halaman Admin",
+            "status": "Berhasil",
+            "note": "19 file Admin memanggil require_admin()."
+        },
+        {
+            "title": "Peserta tidak dapat melihat data peserta lain",
+            "status": "Berhasil",
+            "note": "13 halaman Peserta memanggil require_participant() & filter $_SESSION['auth']['id']."
+        },
+        {
+            "title": "Peserta tidak dapat mengubah UID RFID",
+            "status": "Berhasil",
+            "note": "peserta\/rfid.php bersifat read-only dengan UID tersamarkan; mutasi UID hanya di admin\/rfid\/index.php."
+        },
+        {
+            "title": "Peserta tidak dapat mengunduh sertifikat peserta lain",
+            "status": "Berhasil",
+            "note": "peserta\/sertifikat\/download.php memverifikasi kepemilikan registration participant_id & progres 5\/5."
+        }
+    ],
+    "manual_rfid": {
+        "rfid_login": {
+            "label": "Tap kartu RFID fisik pada halaman Login (HID reader)",
+            "status": "Perlu Pengujian Manual",
+            "note": "Belum ada perangkat RFID fisik yang dihubungkan dan diuji."
+        },
+        "rfid_attendance": {
+            "label": "Tap kartu RFID fisik pada Verifikasi Kehadiran Admin",
+            "status": "Perlu Pengujian Manual",
+            "note": "Belum ada perangkat RFID fisik yang dihubungkan dan diuji."
+        },
+        "rfid_unknown": {
+            "label": "Tap kartu RFID fisik yang belum terdaftar (harus ditolak)",
+            "status": "Perlu Pengujian Manual",
+            "note": "Belum ada perangkat RFID fisik yang dihubungkan dan diuji."
+        }
+    },
+    "executed_at": "2026-12-10 04:39:31",
+    "database": "event_certificate_schedule_smoke"
+}

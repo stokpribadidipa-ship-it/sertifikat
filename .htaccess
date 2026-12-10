@@ -1,0 +1,5 @@
+Options -Indexes
+
+ErrorDocument 403 /event_certificate/errors/error.php?code=403
+ErrorDocument 404 /event_certificate/errors/error.php?code=404
+ErrorDocument 500 /event_certificate/errors/error.php?code=500

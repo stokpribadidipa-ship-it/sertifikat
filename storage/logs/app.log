@@ -1,0 +1,62 @@
+[10-Dec-2026 02:50:13 UTC] {"timestamp":"2026-12-10T02:50:13+00:00","level":"warning","message":"Participant access denied","context":{"path":"/event_certificate/peserta/dashboard.php","role":"admin"}}
+[10-Dec-2026 02:50:13 UTC] {"timestamp":"2026-12-10T02:50:13+00:00","level":"warning","message":"HTTP error page shown","context":{"status":404,"path":"/event_certificate/no-such-page-404"}}
+[10-Dec-2026 02:50:13 UTC] {"timestamp":"2026-12-10T02:50:13+00:00","level":"warning","message":"HTTP error page shown","context":{"status":403,"path":"/event_certificate/config/database.php"}}
+[10-Dec-2026 02:50:13 UTC] {"timestamp":"2026-12-10T02:50:13+00:00","level":"warning","message":"HTTP error page shown","context":{"status":403,"path":"/event_certificate/database/event_certificate.sql"}}
+[10-Dec-2026 02:56:02 UTC] {"timestamp":"2026-12-10T02:56:02+00:00","level":"error","message":"RFID management failed","context":{"exception":"PDOException","detail":"SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'AUDIT-UID-WEB-TEST-01' for key 'participants.uq_participants_rfid_uid'","file":"C:\\laragon\\www\\event_certificate\\admin\\rfid\\index.php","line":67}}
+[10-Dec-2026 02:57:17 UTC] {"timestamp":"2026-12-10T02:57:17+00:00","level":"warning","message":"HTTP error page shown","context":{"status":404,"path":"/event_certificate/no-such-page-audit"}}
+[10-Dec-2026 02:57:17 UTC] {"timestamp":"2026-12-10T02:57:17+00:00","level":"warning","message":"HTTP error page shown","context":{"status":403,"path":"/event_certificate/config/database.php"}}
+[10-Dec-2026 02:57:17 UTC] {"timestamp":"2026-12-10T02:57:17+00:00","level":"warning","message":"HTTP error page shown","context":{"status":403,"path":"/event_certificate/database/event_certificate.sql"}}
+[10-Dec-2026 02:57:17 UTC] {"timestamp":"2026-12-10T02:57:17+00:00","level":"warning","message":"HTTP error page shown","context":{"status":403,"path":"/event_certificate/storage/logs/app.log"}}
+[10-Dec-2026 02:57:17 UTC] {"timestamp":"2026-12-10T02:57:17+00:00","level":"warning","message":"HTTP error page shown","context":{"status":403,"path":"/event_certificate/tests/rfid_schema_smoke.php"}}
+[10-Dec-2026 02:57:27 UTC] {"timestamp":"2026-12-10T02:57:27+00:00","level":"warning","message":"HTTP error page shown","context":{"status":500,"path":"/event_certificate/errors/error.php?code=500"}}
+[10-Dec-2026 02:57:27 UTC] {"timestamp":"2026-12-10T02:57:27+00:00","level":"warning","message":"HTTP error page shown","context":{"status":404,"path":"/event_certificate/no-such-page-final"}}
+[10-Dec-2026 02:59:40 UTC] PHP Fatal error:  Uncaught RuntimeException: audit smoke exception detail in Command line code:1
+Stack trace:
+#0 {main}
+  thrown in Command line code on line 1
+[10-Dec-2026 02:59:40 UTC] {"timestamp":"2026-12-10T02:59:40+00:00","level":"critical","message":"Fatal PHP error","context":{"message":"Uncaught RuntimeException: audit smoke exception detail in Command line code:1\nStack trace:\n#0 {main}\n  thrown","file":"Command line code","line":1}}
+[10-Dec-2026 03:39:21 UTC] {"timestamp":"2026-12-10T03:39:21+00:00","level":"warning","message":"Authentication required","context":{"path":"/event_certificate/admin/jadwal/index.php?view=month&anchor=2026-12-10"}}
+[10-Dec-2026 10:43:02 Asia/Jakarta] {"timestamp":"2026-12-10T10:43:02+07:00","level":"error","message":"Event schedule update failed","context":{"exception":"PDOException","detail":"SQLSTATE[HY093]: Invalid parameter number","file":"C:\\laragon\\www\\event_certificate\\admin\\jadwal\\index.php","line":175}}
+[10-Dec-2026 03:56:50 UTC] {"timestamp":"2026-12-10T03:56:50+00:00","level":"warning","message":"Admin access denied","context":{"path":"/admin/dashboard.php","role":"participant"}}
+[10-Dec-2026 03:57:23 UTC] {"timestamp":"2026-12-10T03:57:23+00:00","level":"warning","message":"Authentication failed","context":{"method":"rfid"}}
+[10-Dec-2026 03:57:28 UTC] {"timestamp":"2026-12-10T03:57:28+00:00","level":"warning","message":"Authentication failed","context":{"method":"credentials"}}
+[10-Dec-2026 03:59:31 UTC] {"timestamp":"2026-12-10T03:59:31+00:00","level":"warning","message":"Invalid CSRF token rejected","context":{"path":"/auth/login.php","role":"guest"}}
+[10-Dec-2026 04:01:45 UTC] {"timestamp":"2026-12-10T04:01:45+00:00","level":"warning","message":"Authentication failed","context":{"method":"rfid"}}
+[10-Dec-2026 04:32:18 UTC] {"timestamp":"2026-12-10T04:32:18+00:00","level":"warning","message":"Authentication required","context":{"path":"/event_certificate/admin/dashboard.php"}}
+[10-Dec-2026 04:34:27 UTC] {"timestamp":"2026-12-10T04:34:27+00:00","level":"warning","message":"HTTP error page shown","context":{"status":404,"path":"/event_certificate/admin/pengujian.php"}}
+[10-Dec-2026 04:37:01 UTC] {"timestamp":"2026-12-10T04:37:01+00:00","level":"warning","message":"Authentication required","context":{"path":"/event_certificate/admin/jadwal/index.php?view=month&anchor=2026-12-10"}}
+[10-Dec-2026 04:37:04 UTC] {"timestamp":"2026-12-10T04:37:04+00:00","level":"warning","message":"Authentication required","context":{"path":"/event_certificate/admin/jadwal/index.php?view=month&anchor=2026-12-10"}}
+[10-Dec-2026 04:39:30 UTC] {"timestamp":"2026-12-10T04:39:30+00:00","level":"warning","message":"HTTP error page shown","context":{"status":403,"path":"/event_certificate/config/database.php"}}
+[10-Dec-2026 04:39:30 UTC] {"timestamp":"2026-12-10T04:39:30+00:00","level":"warning","message":"HTTP error page shown","context":{"status":403,"path":"/event_certificate/storage/logs/app.log"}}
+[10-Dec-2026 04:39:30 UTC] {"timestamp":"2026-12-10T04:39:30+00:00","level":"warning","message":"HTTP error page shown","context":{"status":403,"path":"/event_certificate/database/event_certificate.sql"}}
+[10-Dec-2026 04:39:54 UTC] {"timestamp":"2026-12-10T04:39:54+00:00","level":"warning","message":"Admin access denied","context":{"path":"/admin/dashboard.php","role":"participant"}}
+[10-Dec-2026 04:39:54 UTC] {"timestamp":"2026-12-10T04:39:54+00:00","level":"warning","message":"Admin access denied","context":{"path":"/admin/logs.php","role":"participant"}}
+[10-Dec-2026 04:43:55 UTC] {"timestamp":"2026-12-10T04:43:55+00:00","level":"warning","message":"Authentication failed","context":{"method":"rfid"}}
+[10-Dec-2026 05:29:08 UTC] {"timestamp":"2026-12-10T05:29:08+00:00","level":"warning","message":"Authentication failed","context":{"method":"credentials"}}
+[10-Dec-2026 05:29:20 UTC] {"timestamp":"2026-12-10T05:29:20+00:00","level":"warning","message":"Authentication failed","context":{"method":"credentials"}}
+[10-Dec-2026 05:29:27 UTC] {"timestamp":"2026-12-10T05:29:27+00:00","level":"warning","message":"Authentication failed","context":{"method":"credentials"}}
+[10-Dec-2026 05:43:13 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'email' in 'field list' in Command line code:1
+Stack trace:
+#0 Command line code(1): PDO->query('SELECT id, nama...')
+#1 {main}
+  thrown in Command line code on line 1
+[10-Dec-2026 05:43:13 UTC] {"timestamp":"2026-12-10T05:43:13+00:00","level":"critical","message":"Fatal PHP error","context":{"message":"Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'email' in 'field list' in Command line code:1\nStack trace:\n#0 Command line code(1): PDO->query('SELECT id, nama...')\n#1 {main}\n  thrown","file":"Command line code","line":1}}
+[10-Dec-2026 06:31:28 UTC] {"timestamp":"2026-12-10T06:31:28+00:00","level":"error","message":"Certificate issue failed","context":{"exception":"PDOException","detail":"SQLSTATE[45000]: <<Unknown error>>: 1644 Sertifikat hanya dapat diterbitkan setelah peserta memiliki minimal 5 kehadiran valid","file":"C:\\laragon\\www\\event_certificate\\models\\certificate.php","line":358}}
+[10-Dec-2026 06:31:31 UTC] {"timestamp":"2026-12-10T06:31:31+00:00","level":"error","message":"Certificate issue failed","context":{"exception":"PDOException","detail":"SQLSTATE[45000]: <<Unknown error>>: 1644 Sertifikat hanya dapat diterbitkan setelah peserta memiliki minimal 5 kehadiran valid","file":"C:\\laragon\\www\\event_certificate\\models\\certificate.php","line":358}}
+[10-Dec-2026 06:32:24 UTC] {"timestamp":"2026-12-10T06:32:24+00:00","level":"error","message":"Unhandled application exception","context":{"exception":"PDOException","detail":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'nama_lokasi' in 'where clause'","file":"Standard input code","line":5}}
+[10-Dec-2026 06:33:35 UTC] {"timestamp":"2026-12-10T06:33:35+00:00","level":"error","message":"Unhandled application exception","context":{"exception":"PDOException","detail":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 't.status' in 'field list'","file":"Standard input code","line":11}}
+[10-Dec-2026 06:33:35 UTC] PHP Warning:  http_response_code(): Cannot set response code - headers already sent (output started at Standard input code:5) in C:\laragon\www\event_certificate\includes\bootstrap.php on line 60
+[10-Dec-2026 06:36:06 UTC] {"timestamp":"2026-12-10T06:36:06+00:00","level":"error","message":"Certificate issue failed","context":{"exception":"PDOException","detail":"SQLSTATE[45000]: <<Unknown error>>: 1644 Sertifikat hanya dapat diterbitkan setelah peserta memiliki minimal 5 kehadiran valid","file":"C:\\laragon\\www\\event_certificate\\models\\certificate.php","line":358}}
+[10-Dec-2026 06:37:05 UTC] PHP Warning:  Undefined array key "event_id" in C:\laragon\www\event_certificate\models\certificate.php on line 300
+[10-Dec-2026 06:37:05 UTC] {"timestamp":"2026-12-10T06:37:05+00:00","level":"error","message":"Certificate issue failed","context":{"exception":"InvalidArgumentException","detail":"Sertifikat terkunci. Peserta baru memiliki 0/1 kehadiran; minimal 1/1.","file":"C:\\laragon\\www\\event_certificate\\models\\certificate.php","line":302}}
+[10-Dec-2026 06:39:30 UTC] PHP Warning:  Undefined array key "event_id" in C:\laragon\www\event_certificate\models\certificate.php on line 300
+[10-Dec-2026 06:39:30 UTC] {"timestamp":"2026-12-10T06:39:30+00:00","level":"error","message":"Certificate issue failed","context":{"exception":"InvalidArgumentException","detail":"Sertifikat terkunci. Peserta baru memiliki 0/1 kehadiran; minimal 1/1.","file":"C:\\laragon\\www\\event_certificate\\models\\certificate.php","line":302}}
+[10-Dec-2026 06:40:23 UTC] PHP Warning:  Undefined array key "event_id" in C:\laragon\www\event_certificate\models\certificate.php on line 300
+[10-Dec-2026 06:40:53 UTC] PHP Warning:  Undefined array key "event_id" in C:\laragon\www\event_certificate\models\certificate.php on line 300
+[10-Dec-2026 06:40:53 UTC] {"timestamp":"2026-12-10T06:40:53+00:00","level":"error","message":"Certificate issue failed","context":{"exception":"InvalidArgumentException","detail":"Sertifikat terkunci. Peserta baru memiliki 0/1 kehadiran; minimal 1/1.","file":"C:\\laragon\\www\\event_certificate\\models\\certificate.php","line":302}}
+[10-Dec-2026 06:43:41 UTC] PHP Warning:  Undefined array key "event_id" in C:\laragon\www\event_certificate\models\certificate.php on line 300
+[10-Dec-2026 06:43:41 UTC] {"timestamp":"2026-12-10T06:43:41+00:00","level":"error","message":"Certificate issue failed","context":{"exception":"InvalidArgumentException","detail":"Sertifikat terkunci. Peserta baru memiliki 0/1 kehadiran; minimal 1/1.","file":"C:\\laragon\\www\\event_certificate\\models\\certificate.php","line":302}}
+[10-Dec-2026 06:48:12 UTC] PHP Warning:  Undefined array key "kode_peserta" in C:\laragon\www\event_certificate\models\certificate.php on line 257
+[10-Dec-2026 06:50:46 UTC] PHP Warning:  Undefined array key "kode_peserta" in C:\laragon\www\event_certificate\models\certificate.php on line 259
+[10-Dec-2026 06:50:49 UTC] PHP Warning:  Undefined array key "kode_peserta" in C:\laragon\www\event_certificate\models\certificate.php on line 259
+[10-Dec-2026 06:53:32 UTC] PHP Warning:  Undefined array key "kode_peserta" in C:\laragon\www\event_certificate\models\certificate.php on line 268
